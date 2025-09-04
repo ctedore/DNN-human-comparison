@@ -1,6 +1,8 @@
 # DNN-human-comparison
 DNN code associated with Arias M, Behrendt L, Dreßler L, Raka A, Perrier C, Elias M, Gomez D, Renoult JP, & Tedore C (2025). Testing the equivalency of human “predators” and deep neural networks in the detection of cryptic moths. Journal of Evolutionary Biology, 38(2), 214–224. https://doi.org/10.5061/dryad.w0vt4b92k 
 
+All code shown here was written by Cynthia Tedore.
+
 Researchers have shown growing interest in using deep neural networks (DNNs) to efficiently test the effects of perceptual processes on the evolution of colour patterns and morphologies. Whether this is a valid approach remains unclear, as it is unknown whether the relative detectability of ecologically relevant stimuli to DNNs actually matches that of biological neural networks. The paper associated with this code compares the performance of 6 DNNs (trained via transfer learning) and humans in detecting differently-camouflaged moths on tree trunks. The code presented here uses transfer learning to train six DNNs (AlexNet, VGG-16, VGG-19, ResNet-18, SqueezeNet, and GoogLeNet) to detect camouflaged artificial moths on tree trunks, and then tests their performance on a previously unseen dataset.
 
 ## Description of the data and file structure
